@@ -2,8 +2,8 @@
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
 # Mindfulness aplikacija
-Grupa <G07.2>
-Tim:
+Tim: <TG07.2>  
+Ime tima: Pomna sedmica
 * Tara Tafra, tara.tafra@fer.hr
 * Ema Hofer, ema.hofer@fer.hr
 * Martin Ante Rogošić, martin-ante.rogosic@fer.hr
