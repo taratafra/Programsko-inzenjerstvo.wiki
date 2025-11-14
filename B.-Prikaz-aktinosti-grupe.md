@@ -1,25 +1,96 @@
-TO DO 
-
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
-
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
-1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+# Dnevnik sastajanja
+## 1. sastanak
+* Datum: 10. listopada 2021.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+  > * upoznavanje sa timom, podjela posla, dogovor sastanaka, napravljen repozitorij
+  >> * LOŠE dogovor načina komunikacije
+  >> * BOLJE uspostavljena Discord grupa svih članova i demonstratora
+  > * inicijalna organizacija i plan rada
+
+---
+
+## 2. sastanak
+* Datum: 15. listopada 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+  > * skidanje repozitorija i instalacija svega potrebnog
+  > * spajanje back i front, upoznavanje sa gitom
+ 
+---
+
+## 3. sastanak
+* Datum: 17. listopada 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * deploy front i backa
+  > * dizajn fronta
+  > * dogovor da je idući korak login
+
+---
+
+## 4. sastanak
+* Datum: 22. listopada 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * kako spojiti bazu s backendom
+  > * podignut template wikia na repozitorij
+
+---
+
+## 5. sastanak
+* Datum: 24. listopada 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * razgovor o arhitekturi stranice
+  > * razgovor o loginu i registraciji
+
+---
+
+## 6. sastanak
+* Datum: 29. listopada 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * modeliranje obrazaca uporabe
+  > * izrada sekvencijskih dijagrama klasa
+  > * razgovor o izgledu upitnika
+
+---
+
+## 7. sastanak
+* Datum: 5. studenoga 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * napravljen front i back login-a i registracije
+  > * napravljen home page front
+
+---
+
+## 8. sastanak
+* Datum: 7. studenoga 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * napravljen back upitnika
+  > * personalizirane poruke ovisno o rješenom upitniku
+
+---
+
+## 9. sastanak
+* Datum: 11. studenoga 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * mergeano sve na prijaviSe
+  > * spojene sve funkcionalnosti
+  > * napravljen front upitnika
+
+---
+
+## 10. sastanak
+* Datum: 13. studenoga 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * zadnja uređivanja CSS-a za login, registraciju, upitnik i home page
+  > * deploy aplikacije na Render
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
