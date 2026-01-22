@@ -92,6 +92,51 @@
   > * zadnja uređivanja CSS-a za login, registraciju, upitnik i home page
   > * deploy aplikacije na Render
 
+---
+
+## 11. sastanak
+* Datum: 4. prosinca 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * rekonstrukcija frontenda, login, provjera lozinke, popravljeni bugovi
+  > * rekonstrukcija backenda, uklanjanje bugova
+  > * profili za deploy
+
+---
+
+## 12. sastanak
+* Datum: 10. prosinca 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * uploadanje sadržaja, koncept za frontend
+  > * implementacija sadržaja sa strane backenda
+
+---
+
+## 13. sastanak
+* Datum: 7. siječnja 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * rasprava o trenerima i registraciji
+  > * mergeanje prošlih promjena, rasprava o Firebaseu
+
+---
+
+## 14. sastanak
+* Datum: 14. stude 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * napravljen watch page, popravljena lozinka
+  > * watch spojen sa backendom, baza videa/audia/blogova složena
+
+---
+
+## 15. sastanak
+* Datum: 5. studenoga 2025.
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
+* Teme sastanka:
+  > * deploy
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
