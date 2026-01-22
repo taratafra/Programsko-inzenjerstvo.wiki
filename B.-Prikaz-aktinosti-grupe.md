@@ -106,7 +106,7 @@
 
 ## 12. sastanak
 * Datum: 10. prosinca 2025.
-* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, I. Jakovljević, I. Lučić
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
   > * uploadanje sadržaja, koncept za frontend
   > * implementacija sadržaja sa strane backenda
@@ -115,7 +115,7 @@
 
 ## 13. sastanak
 * Datum: 7. siječnja 2025.
-* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, I. Jakovljević, I. Lučić
+* Prisustvovali: A. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
   > * rasprava o trenerima i registraciji
   > * mergeanje prošlih promjena, rasprava o Firebaseu
