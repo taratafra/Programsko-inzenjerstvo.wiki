@@ -165,12 +165,11 @@
 | Dokumentacija baze podataka        |  -            | 6              | -             | -               | -             | -             | -             |
 | Popis literature                  |  -            | 1              | -             | -               | -             | -             | 2             |
 
-# Dijagram pregleda promjena 
+---
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+# Dijagram pregleda promjena 
+<img width="623" height="1095" alt="Screenshot_20260123_141756" src="https://github.com/user-attachments/assets/a36c4574-2368-442e-a825-dd8f50a4cb61" />
+.
 
 # Kjučni izazovi i rješenja
 
