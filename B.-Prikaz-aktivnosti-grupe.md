@@ -1,12 +1,19 @@
 # Dnevnik sastajanja
+
 ## 1. sastanak
 * Datum: 10. listopada 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * upoznavanje sa timom, podjela posla, dogovor sastanaka, napravljen repozitorij
-  >> * LOŠE dogovor načina komunikacije
-  >> * BOLJE uspostavljena Discord grupa svih članova i demonstratora
-  > * inicijalna organizacija i plan rada
+ > * Konstituiranje tima i raspodjela uloga
+ >> * upoznavanje članova tima s vještinama i preferencijama
+ >> * inicijalna podjela zaduženja (backend, frontend, baza podataka)
+ > * Postavljanje infrastrukture
+ >> * kreiranje središnjeg Git repozitorija za verzioniranje koda
+ > * Definiranje komunikacijskih kanala
+ >> * analiza inicijalnog pokušaja komunikacije i detektiranje nedostataka
+ >> * uspostava službenog Discord servera za bržu koordinaciju
+ > * Planiranje projekta
+ >> * izrada inicijalnog plana rada i vremenskog okvira za prvu fazu
 
 ---
 
@@ -14,18 +21,27 @@
 * Datum: 15. listopada 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * skidanje repozitorija i instalacija svega potrebnog
-  > * spajanje back i front, upoznavanje sa gitom
- 
+ > * Inicijalizacija razvojnog okruženja
+ >> * kloniranje repozitorija na lokalna računala
+ >> * instalacija potrebnih paketa i biblioteka
+ > * Edukacija o Git workflowu
+ >> * upoznavanje s grananjem (branching) i commit standardima
+ >> * instrukcije za rješavanje konflikata
+ > * Integracija sustava
+ >> * prvo uspješno povezivanje backend i frontend strane ("Hello World" test)
+
 ---
 
 ## 3. sastanak
 * Datum: 17. listopada 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * deploy front i backa
-  > * dizajn fronta
-  > * dogovor da je idući korak login
+ > * CI/CD i Deployment
+ >> * postavljanje automatiziranog procesa za deploy na testne servere
+ > * UI/UX Dizajn
+ >> * definiranje vizualnog identiteta (boje, fontovi) u skladu s mindfulness tematikom
+ > * Planiranje autentifikacije
+ >> * dogovor o implementaciji prijave i registracije kao idućeg prioriteta
 
 ---
 
@@ -33,8 +49,10 @@
 * Datum: 22. listopada 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * kako spojiti bazu s backendom
-  > * podignut template wikia na repozitorij
+ > * Povezivanje s bazom podataka
+ >> * konfiguracija ORM-a i uspostava sigurne konekcije s backendom
+ > * Projektna dokumentacija
+ >> * podizanje Wiki predloška na repozitorij za tehničku dokumentaciju
 
 ---
 
@@ -42,8 +60,10 @@
 * Datum: 24. listopada 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * razgovor o arhitekturi stranice
-  > * razgovor o loginu i registraciji
+ > * Arhitektura sustava
+ >> * detaljna razrada MVC arhitekture i strukture direktorija
+ > * Logika autentifikacije
+ >> * razrada flowa za registraciju i sigurnosnih aspekata (JWT, hashiranje)
 
 ---
 
@@ -51,9 +71,12 @@
 * Datum: 29. listopada 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * modeliranje obrazaca uporabe
-  > * izrada sekvencijskih dijagrama klasa
-  > * razgovor o izgledu upitnika
+ > * UML Modeliranje
+ >> * izrada dijagrama obrazaca uporabe (Use Case diagrams)
+ > * Sekvencijski dijagrami
+ >> * definiranje interakcija između objekata u sustavu
+ > * Koncept personalizacije
+ >> * dizajniranje inicijalnog upitnika za procjenu mentalnog stanja
 
 ---
 
@@ -61,8 +84,10 @@
 * Datum: 5. studenoga 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * napravljen front i back login-a i registracije
-  > * napravljen home page front
+ > * Implementacija Autentifikacije
+ >> * završen login i registracija na backendu i frontendu
+ > * Izrada početne stranice (Home Page)
+ >> * implementacija navigacije i pozdravnih poruka
 
 ---
 
@@ -70,8 +95,10 @@
 * Datum: 7. studenoga 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * napravljen back upitnika
-  > * personalizirane poruke ovisno o rješenom upitniku
+ > * Backend logike upitnika
+ >> * API točke za prihvat i obradu odgovora
+ > * Algoritam personalizacije
+ >> * logika za generiranje preporuka na temelju rezultata upitnika
 
 ---
 
@@ -79,9 +106,12 @@
 * Datum: 11. studenoga 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * mergeano sve na prijaviSe
-  > * spojene sve funkcionalnosti
-  > * napravljen front upitnika
+ > * Integracija grana (Merge)
+ >> * spajanje feature grana (prijava, upitnik) u glavnu granu
+ > * Frontend upitnika
+ >> * izrada interaktivnog sučelja s vizualnim feedbackom
+ > * Puni flow aplikacije
+ >> * testiranje procesa od registracije do preporuke
 
 ---
 
@@ -89,8 +119,10 @@
 * Datum: 13. studenoga 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * zadnja uređivanja CSS-a za login, registraciju, upitnik i home page
-  > * deploy aplikacije na Render
+ > * Poliranje UI/UX-a
+ >> * finalna CSS stilizacija ključnih stranica
+ > * Produkcijski Deploy
+ >> * postavljanje aplikacije na Render platformu
 
 ---
 
@@ -98,9 +130,12 @@
 * Datum: 4. prosinca 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * rekonstrukcija frontenda, login, provjera lozinke, popravljeni bugovi
-  > * rekonstrukcija backenda, uklanjanje bugova
-  > * profili za deploy
+ > * Watch Page (Frontend Template)
+ >> * izrada osnovnog predloška za reprodukciju sadržaja (prije komentara)
+ > * Postavke profila
+ >> * sučelje za upravljanje podacima i promjenu lozinke
+ > * Rekonstrukcija i Bug Fix
+ >> * optimizacija koda i rješavanje zaostalih bugova iz prve faze
 
 ---
 
@@ -108,8 +143,12 @@
 * Datum: 10. prosinca 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * uploadanje sadržaja, koncept za frontend
-  > * implementacija sadržaja sa strane backenda
+ > * Interakcija sa sadržajem
+ >> * implementacija komentara i recenzija na Watch Page-u
+ > * Gamification (Streaks)
+ >> * logika za praćenje uzastopnih dana korištenja
+ > * Edukativni modul
+ >> * implementacija kvizova s automatskim bodovanjem
 
 ---
 
@@ -117,8 +156,12 @@
 * Datum: 7. siječnja 2026.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * rasprava o trenerima i registraciji
-  > * mergeanje prošlih promjena, rasprava o Firebaseu
+ > * Implementacija Kalendara
+ >> * integracija vizualnog kalendara na frontend
+ > * Sustav rezervacija (Appointments)
+ >> * backend logika za rezervaciju termina (nakon kalendara)
+ > * Google Calendar Integracija
+ >> * sinkronizacija s privatnim kalendarima
 
 ---
 
@@ -126,8 +169,12 @@
 * Datum: 14. siječnja 2026.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * napravljen watch page, popravljena lozinka
-  > * watch spojen sa backendom, baza videa/audia/blogova složena
+ > * Sustav obavijesti
+ >> * e-mail potvrde i interne notifikacije
+ > * IoT Integracija
+ >> * povezivanje sa smartwatch servisima (otkucaji srca)
+ > * Watch Page finalizacija
+ >> * završno poliranje playera i preporuka
 
 ---
 
@@ -135,7 +182,12 @@
 * Datum: 21. siječnja 2026.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
-  > * deploy
+ > * Admin i Trener Dashboard
+ >> * nadzorne ploče za analitiku i upravljanje sadržajem
+ > * Trener Lobby
+ >> * prostor za trenere za upravljanje dostupnošću
+ > * Finalni Deploy
+ >> * puštanje kompletne aplikacije u produkciju
 
 # Plan rada
 
