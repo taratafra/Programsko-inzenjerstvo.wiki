@@ -138,10 +138,8 @@
   > * deploy
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+
+<img width="1348" height="636" alt="Screenshot_20260123_153633" src="https://github.com/user-attachments/assets/dc202934-6488-4ce5-a072-5b1fc48ce759" />
 
 ***
 # Tablica aktivnosti
@@ -173,6 +171,8 @@
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+Tijekom realizacije projekta tim se susreo s nizom izazova koji su značajno doprinijeli našem profesionalnom razvoju. Kao početni i najizraženiji problem pokazao se nedostatak iskustva u ovom području programiranja, što je u ranim fazama usporilo napredak razvoja. Međutim, kroz kontinuirano učenje, istraživanje i međusobnu suradnju, članovi tima uspješno su nadogradili svoja znanja te zajedničkim radom pronašli učinkovita rješenja za postavljene zadatke.
+
+Posebne poteškoće pojavile su se prilikom procesa implementacije (deploy) aplikacije, kao i pri integraciji vanjskih servisa sa sustavom. Ovi tehnički izazovi zahtijevali su dodatno vrijeme za analizu, testiranje i prilagodbu konfiguracija, ali su u konačnici uspješno savladani zahvaljujući timskom radu i sustavnom pristupu rješavanju problema.
+
+Kroz ovaj projekt stekli smo vrijedno praktično iskustvo, unaprijedili tehničke vještine te razvili sposobnost rada u timu, što smatramo jednim od najvažnijih rezultata cjelokupnog procesa. Projekt je za sve sudionike predstavljao zanimljivo i edukativno iskustvo koje će poslužiti kao snažna osnova za buduće profesionalne izazove.
