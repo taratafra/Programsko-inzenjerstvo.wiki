@@ -1,5 +1,3 @@
-A. Popis literature
-
 Službena dokumentacija razvojnih okvira (Backend & Security)
 
 1. Spring.io, "Spring Boot Reference Documentation"
