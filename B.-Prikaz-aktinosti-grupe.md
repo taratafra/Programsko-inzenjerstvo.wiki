@@ -114,7 +114,7 @@
 ---
 
 ## 13. sastanak
-* Datum: 7. siječnja 2025.
+* Datum: 7. siječnja 2026.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
   > * rasprava o trenerima i registraciji
@@ -123,7 +123,7 @@
 ---
 
 ## 14. sastanak
-* Datum: 14. stude 2025.
+* Datum: 14. siječnja 2026.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
   > * napravljen watch page, popravljena lozinka
@@ -132,7 +132,7 @@
 ---
 
 ## 15. sastanak
-* Datum: 5. studenoga 2025.
+* Datum: 21. siječnja 2026.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
   > * deploy
