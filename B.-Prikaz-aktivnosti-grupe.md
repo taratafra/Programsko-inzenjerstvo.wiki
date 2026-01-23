@@ -11,7 +11,6 @@
  >> * kreiranje središnjeg Git repozitorija za verzioniranje koda
  > * Definiranje komunikacijskih kanala
  >> * analiza inicijalnog pokušaja komunikacije i detektiranje nedostataka
- >> * uspostava službenog Discord servera za bržu koordinaciju
  > * Planiranje projekta
  >> * izrada inicijalnog plana rada i vremenskog okvira za prvu fazu
 
@@ -25,10 +24,10 @@
  >> * kloniranje repozitorija na lokalna računala
  >> * instalacija potrebnih paketa i biblioteka
  > * Edukacija o Git workflowu
- >> * upoznavanje s grananjem (branching) i commit standardima
+ >> * upoznavanje s grananjem i commit standardima
  >> * instrukcije za rješavanje konflikata
  > * Integracija sustava
- >> * prvo uspješno povezivanje backend i frontend strane ("Hello World" test)
+ >> * prvo uspješno povezivanje backend i frontend strane
 
 ---
 
@@ -72,7 +71,7 @@
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
  > * UML Modeliranje
- >> * izrada dijagrama obrazaca uporabe (Use Case diagrams)
+ >> * izrada dijagrama obrazaca uporabe
  > * Sekvencijski dijagrami
  >> * definiranje interakcija između objekata u sustavu
  > * Koncept personalizacije
@@ -131,7 +130,7 @@
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
  > * Watch Page (Frontend Template)
- >> * izrada osnovnog predloška za reprodukciju sadržaja (prije komentara)
+ >> * izrada osnovnog predloška za reprodukciju sadržaja
  > * Postavke profila
  >> * sučelje za upravljanje podacima i promjenu lozinke
  > * Rekonstrukcija i Bug Fix
@@ -158,8 +157,8 @@
 * Teme sastanka:
  > * Implementacija Kalendara
  >> * integracija vizualnog kalendara na frontend
- > * Sustav rezervacija (Appointments)
- >> * backend logika za rezervaciju termina (nakon kalendara)
+ > * Sustav rezervacija
+ >> * backend logika za rezervaciju termina
  > * Google Calendar Integracija
  >> * sinkronizacija s privatnim kalendarima
 
@@ -172,7 +171,7 @@
  > * Sustav obavijesti
  >> * e-mail potvrde i interne notifikacije
  > * IoT Integracija
- >> * povezivanje sa smartwatch servisima (otkucaji srca)
+ >> * povezivanje sa smartwatch servisima
  > * Watch Page finalizacija
  >> * završno poliranje playera i preporuka
 
