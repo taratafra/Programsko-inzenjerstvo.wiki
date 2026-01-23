@@ -4,8 +4,8 @@ Rev. | Opis promjene/dodatka | Autori | Datum
 -- | -- | -- | --
 0.1 | Napravljen predložak | Ime člana | 30.10.2023
 0.2 |   |   |  
-  |   |   |  
-
+0.x |  Nadogradnja dijagrama obrazaca uporabe i opisa obrazaca uporabe | Ema Hofer |  20.1.2026 |  
+0.x |  Dinamičko ponašanje aplikacije | Ema Hofer |  
 
 
 ovo treba biti vidljivo u samoj dinamici promjena repozitorija
