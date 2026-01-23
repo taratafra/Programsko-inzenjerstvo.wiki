@@ -1,6 +1,6 @@
 # Dnevnik sastajanja
 ## 1. sastanak
-* Datum: 10. listopada 2021.
+* Datum: 10. listopada 2025.
 * Prisustvovali: T. Tafra, E. Hofer, M.A. Rogošić, Z. Sučić, L. Spajić, I. Jakovljević, I. Lučić
 * Teme sastanka:
   > * upoznavanje sa timom, podjela posla, dogovor sastanaka, napravljen repozitorij
