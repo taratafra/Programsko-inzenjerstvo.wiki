@@ -143,40 +143,27 @@
 > * Uključuje akronime angažiranih članova tima
 > TODO: primjer
 
+***
 # Tablica aktivnosti
-
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
-
+| Aktivnost                         | Tara Tafra | Martin Ante Rogošić | Ivan Lučić  | Ema Hofer |  Lovro Spajić  | Zvonimir Sučić | Ivan Jakovljević  |
+| -------------                     | ------------- | -------------  | ------------- | -------------   | ------------- | ------------- | ------------- | 
+| Upravljanje projektom             |  40           | 15             |  -            | -               | -             | -             | -             |
+| Opis projektnog zadatka           |  3            | 3              | 2             | 1               | 2             | 2             | 1             |
+| Funkcionalni zahtjevi             |  2          | -              | 6             | 2               | -             | 2             | -             |
+| Opis pojedinih obrazaca           |  -           | 8              | 8             | -               | -             | -             | -             |
+| Dijagram obrazaca                 |  -           | 5              | -             | 5               | -             | -             | -             |
+| Sekvencijski dijagrami            |  -            | -              | 6             | -               | -             | -             | -             |
+| Opis ostalih zahtjeva             |  1            | 1              | 1             | 1               | -             | 1             | -             |
+| Arhitektura i dizajn sustava      | 45             | -              |  30          | -               | 40            | 35            | -              |
+| Baza podataka                     |  15            | -              | 15             | -               | 25            | 10             | -             |
+| Dijagram razreda                  |  -            | -              | -             | -               | -             | 2             | -             |
+| Dijagram stanja                   |  -           | -              | -             | 5               | -             | -             | -             |
+| Korištene tehnologije i alati      |  15           |10              | 30             | 10               | 30             | 15             | 10             |
+| Ispitivanje programskog rješenja  |  5            | 15              | 5             | 1               | 5             | 15             | 1             |
+| Upute za puštanje u pogon         |  -            | 10              | -             | -               | 7             | -             | -             |
+| Dnevnik sastajanja                |  2            | 2              | -             | -               | -             | -             | 4             |
+| Dokumentacija baze podataka        |  -            | 6              | -             | -               | -             | -             | -             |
+| Popis literature                  |  -            | 1              | -             | -               | -             | -             | 2             |
 
 # Dijagram pregleda promjena 
 
